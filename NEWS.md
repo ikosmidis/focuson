@@ -2,7 +2,7 @@
 
 ## Bug fixes
 
-* Preserved parameter names in modified profiling, fixing failures when
+* Preserve parameter names in modified profiling, fixing failures when
   focus functions use named indexing, including in `confint()` with
   `method = "mpl"` or `"rstar"`.
 
